@@ -20,7 +20,9 @@
       const el = id === '#top' ? 0 : document.querySelector(id);
       if (el === null) return;
       e.preventDefault();
-      lenis.scrollTo(el, { offset: -76, duration: 1.4 });
+      if (menu && menu.open) menu.open = false;
+      lenis.start();
+      lenis.scrollTo(el, { offset: -76, duration: 1.4, force: true });
     }));
     // the open menu sheet owns the scroll
     const menu = document.querySelector('.menu');
@@ -34,12 +36,12 @@
     el.innerHTML = el.textContent.trim().split(/\s+/).map((w) => `<span class="w"><span>${w}</span></span>`).join(' ');
     return el.querySelectorAll('.w > span');
   };
-  const rise = (el, trigger = el, start = 'top 85%') => gsap.fromTo(split(el), { yPercent: 115 }, { yPercent: 0, duration: 1.1, stagger: 0.07, ease: 'power4.out', scrollTrigger: { trigger, start } });
+  const rise = (el, trigger = el, start = 'top 85%') => gsap.fromTo(split(el), { yPercent: 115, y: 0 }, { yPercent: 0, y: 0, duration: 1.1, stagger: 0.07, ease: 'power4.out', scrollTrigger: { trigger, start } });
 
   // hero: headline rises word by word, the mat opens, the rest settles in
   const heroWords = split(document.querySelector('.hero h1'));
   gsap.timeline({ defaults: { ease: 'power4.out' } })
-    .fromTo(heroWords, { yPercent: 115 }, { yPercent: 0, duration: 1.2, stagger: 0.08 })
+    .fromTo(heroWords, { yPercent: 115, y: 0 }, { yPercent: 0, y: 0, duration: 1.2, stagger: 0.08 })
     .fromTo('.hero .mat', { clipPath: 'inset(-60px -60px 100% -60px)' }, { clipPath: 'inset(-60px -60px -60px -60px)', duration: 1.5, ease: 'expo.out' }, 0.1)
     .fromTo('.hero__text > :not(h1)', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 1, stagger: 0.1 }, 0.45);
   gsap.fromTo('.hero .mat img', { scale: 1.12, yPercent: -3 }, { scale: 1.12, yPercent: 4, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
@@ -64,7 +66,7 @@
     });
     tl.fromTo('.room .frame', { clipPath: 'inset(0% 100% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.4 })
       .fromTo('.room .frame img', { scale: 1.25 }, { scale: 1.02, duration: 1.8 }, '<')
-      .fromTo(split(document.querySelector('.room h2')), { yPercent: 115 }, { yPercent: 0, stagger: 0.1, duration: 0.7, ease: 'power3.out' }, 0.5)
+      .fromTo(split(document.querySelector('.room h2')), { yPercent: 115, y: 0 }, { yPercent: 0, y: 0, stagger: 0.1, duration: 0.7, ease: 'power3.out' }, 0.5)
       .fromTo('.room .ruled > *', { y: 24, opacity: 0 }, { y: 0, opacity: 1, stagger: 0.15, duration: 0.5, ease: 'power3.out' }, 0.9);
   });
   mm.add('(max-width: 60rem), (max-height: 859px)', () => {
