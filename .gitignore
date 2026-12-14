@@ -1,6 +1,6 @@
 netlify.toml
+.hallmark/
 build/
 __pycache__/
 *.pyc
 .DS_Store
-.hallmark/

@@ -1,272 +1,233 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<title>FondOf Coffee Lounge · Jubilee Garden, Kondapur, Hyderabad</title>
+<meta name="description" content="FondOf, a coffee lounge in Jubilee Garden, Kondapur: cane chairs on a long skylit terrace, coffee, cold brews, pizzas, pastas and desserts. Open 7:30 AM to 10:30 PM.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="FondOf, a coffee lounge in Jubilee Garden, Kondapur">
-<meta property="og:description" content="Specialty coffee and an all-day kitchen among the plants in Jubilee Garden, Kothaguda, Hyderabad. Indoor and outdoor seating, free Wi-Fi and parking.">
+<meta property="og:title" content="FondOf Coffee Lounge · Kondapur, Hyderabad">
+<meta property="og:description" content="Cane chairs, a skylit terrace, coffee and pizza in Jubilee Garden, Kondapur.">
 <meta property="og:url" content="https://vishwasracharla.github.io/fondof-cafe/">
-<meta property="og:image" content="https://vishwasracharla.github.io/fondof-cafe/images/room-960.jpg">
+<meta property="og:image" content="https://vishwasracharla.github.io/fondof-cafe/images/counter.jpg">
 <meta name="twitter:card" content="summary_large_image">
-  <title>FondOf, a coffee lounge in Jubilee Garden, Kondapur</title>
-  <meta name="description" content="Specialty coffee and an all-day kitchen among the plants in Jubilee Garden, Kothaguda, Hyderabad. Indoor and outdoor seating, free Wi-Fi and parking.">
-  <meta name="theme-color" content="#2a211b">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://api.fontshare.com">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://api.fontshare.com/v2/css?f[]=sentient@300,400&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="images/window-1920.jpg" imagesrcset="images/window-960.jpg 960w, images/window-1920.jpg 1920w" imagesizes="(min-width: 60rem) 540px, 100vw">
-  <link rel="stylesheet" href="styles.css">
+<meta name="theme-color" content="#66633f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500;1,6..96,700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<div class="air" aria-hidden="true"><canvas id="air"></canvas></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="bean" viewBox="0 0 100 140">
+    <ellipse cx="50" cy="70" rx="32" ry="50" transform="rotate(10 50 70)" fill="currentColor"/>
+    <path d="M57 24C43 52 63 90 44 118" fill="none" stroke="var(--crease, #66633f)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M18 70a32 52 0 0 1 8-34M82 70a32 52 0 0 1-8 34" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".0"/>
+  </symbol>
+</svg>
 
-<header class="slab">
-  <nav class="container" aria-label="Main">
-    <a class="mark" href="#top" aria-label="FondOf, home">FondOf</a>
-    <ul>
-      <li><a href="#coffee">Coffee</a></li>
-      <li><a href="#kitchen">Kitchen</a></li>
-      <li><a href="#room">The room</a></li>
-      <li><a href="#visit">Visit</a></li>
-    </ul>
-    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Fond+Of+The+Coffee+Place+Jubilee+Garden+Kothaguda+Hyderabad" target="_blank" rel="noopener">Directions</a>
-    <details class="menu">
-      <summary aria-label="Menu"><span class="menu__label">Menu</span><span class="menu__icon" aria-hidden="true"></span></summary>
-      <ul class="menu__sheet">
-        <li><a href="#coffee">Coffee</a></li>
-        <li><a href="#kitchen">Kitchen</a></li>
-        <li><a href="#room">The room</a></li>
-        <li><a href="#visit">Visit</a></li>
-      </ul>
-    </details>
+<div class="pre" aria-hidden="true">
+  <div class="pre__core"><svg class="bean-ic pre__bean"><use href="#bean"/></svg><p class="pre__word">fondof</p><p class="pre__n"><b id="preN">0</b>%</p></div>
+</div>
+<div class="bar" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span></span></div>
+
+<header class="nav">
+  <a class="nav__mark" href="#top" aria-label="FondOf Coffee Lounge, top"><svg class="bean-ic"><use href="#bean"/></svg><b>fondof</b></a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#lounge">The lounge</a><a href="#table">The table</a><a href="#menu">Menu</a><a href="#visit">Visit</a>
   </nav>
+  <a class="btn btn--amber nav__cta" href="https://www.google.com/maps/search/?api=1&amp;query=Fond+Of+Coffee+Lounge+Jubilee+Garden+Kothaguda+Kondapur+Hyderabad" target="_blank" rel="noopener">Directions</a>
+  <details class="mnav" id="mnav">
+    <summary aria-label="Open menu"><span>Menu</span><i></i></summary>
+    <div class="mnav__sheet" data-lenis-prevent>
+      <a href="#lounge">The lounge</a><a href="#table">The table</a><a href="#pizza">Pizza</a><a href="#menu">Full menu</a><a href="#visit">Visit</a>
+    </div>
+  </details>
 </header>
+
+<div class="dock" aria-label="Quick actions">
+  <a class="btn" href="#menu">Menu</a>
+  <a class="btn btn--amber" href="https://www.google.com/maps/search/?api=1&amp;query=Fond+Of+Coffee+Lounge+Jubilee+Garden+Kothaguda+Kondapur+Hyderabad" target="_blank" rel="noopener">Directions</a>
+</div>
 
 <main id="top">
 
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="container">
-      <div class="hero__text">
-        <h1 id="hero-title">Coffee among the plants.</h1>
-        <p class="lead">Specialty brews and an all-day kitchen in Jubilee Garden, Kondapur.</p>
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__stage">
+    <p class="hero__kicker">Coffee Lounge <span>·</span> Kondapur, Hyderabad</p>
+    <div class="bean">
+      <img src="images/counter.jpg" width="1400" height="934" alt="The FondOf counter: a wooden front, a pastry display and the bean mark glowing on a terracotta wall" fetchpriority="high">
+    </div>
+    <div class="bean__veil"></div>
+    <h1 id="hero-title" class="hero__title" aria-label="fondof"><span class="hero__word" aria-hidden="true"><i>f</i><i>o</i><i>n</i><i>d</i><i>o</i><i>f</i></span></h1>
+    <p class="bean__line">Come in.<br><em>Stay a while.</em></p>
+    <div class="orb orb--a"><img src="images/green.jpg" width="900" height="603" alt="A tall green juice and a chocolate milkshake on a wooden table"></div>
+    <div class="orb orb--b"><img src="images/sweets.jpg" width="1000" height="636" alt="Brownie, doughnuts, a muffin and cake slices on plates"></div>
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><defs><path id="ring" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#ring" textLength="486" lengthAdjust="spacing">fondof ✦ coffee lounge ✦ kondapur ✦ </textPath></text></svg>
+      <svg class="badge__bean"><use href="#bean"/></svg>
+    </div>
+    <p class="hero__sub">Coffee, pizza and dessert in Jubilee Garden.</p>
+    <p class="hero__hint" aria-hidden="true"><span></span>scroll</p>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true"><div class="ticker__track">
+  <span>Cappuccino</span><span>Cold brew</span><span>Tiramisu</span><span>Funghi Trifolati</span><span>Hot chocolate</span><span>Lotus Biscoff cheesecake</span><span>Kobbari Colada</span><span>Gelato</span>
+  <span>Cappuccino</span><span>Cold brew</span><span>Tiramisu</span><span>Funghi Trifolati</span><span>Hot chocolate</span><span>Lotus Biscoff cheesecake</span><span>Kobbari Colada</span><span>Gelato</span>
+</div></div>
+
+<!-- MANIFESTO -->
+<section class="mani" aria-label="About">
+  <div class="wrap">
+    <p class="mani__eyebrow">fond of <span>(adj.)</span> / having a liking for</p>
+    <p class="mani__text" id="mani">We are fond of slow mornings, of warm wood and cane chairs, of green leaves along a sunlit terrace and a counter that smells of coffee. FondOf is a coffee lounge in Jubilee Garden, Kondapur, with a menu that runs from espresso to pizza to gelato.</p>
+    <svg class="mani__bean bean-ic" role="presentation"><use href="#bean"/></svg>
+  </div>
+</section>
+
+<!-- THE LOUNGE, horizontal reel -->
+<section class="reel" id="lounge" aria-labelledby="lounge-title">
+  <div class="reel__pin">
+    <div class="reel__head">
+      <h2 id="lounge-title" class="split">The lounge</h2>
+      <p>Teak, terracotta and cane under a skylit roof. Scroll sideways to walk in.</p>
+      <p class="reel__count" aria-hidden="true"><b id="reelN">01</b> / 06</p>
+    </div>
+    <div class="reel__track">
+      <figure class="panel panel--bean"><div class="panel__img"><img src="images/facade.jpg" width="1000" height="742" alt="The glass-fronted building at dusk, lit windows and a tree beside the entrance" loading="lazy"></div><figcaption><b>01</b>The building</figcaption></figure>
+      <figure class="panel"><div class="panel__img"><img src="images/steps.jpg" width="1000" height="665" alt="Lit stone steps rising to the entrance, the round bean mark glowing at the top" loading="lazy"></div><figcaption><b>02</b>Up the lit steps</figcaption></figure>
+      <figure class="panel panel--bean"><div class="panel__img"><img src="images/counter.jpg" width="1400" height="934" alt="A teak counter with a pastry display under the glowing bean mark" loading="lazy" style="object-position:50% 50%"></div><figcaption><b>03</b>The counter</figcaption></figure>
+      <figure class="panel"><div class="panel__img"><img src="images/terrace-a.jpg" width="1079" height="718" alt="Cane chairs and wooden tables on a long terrace under a skylit roof, plants along the edge" loading="lazy"></div><figcaption><b>04</b>The long terrace</figcaption></figure>
+      <figure class="panel panel--bean"><div class="panel__img"><img src="images/terrace-b.jpg" width="1079" height="718" alt="Rows of wooden tables with woven cane chairs beside green plants" loading="lazy"></div><figcaption><b>05</b>Cane and green</figcaption></figure>
+      <figure class="panel"><div class="panel__img"><img src="images/sign.jpg" width="1080" height="747" alt="The round FondOf Coffee Lounge sign above a planter of red flowers" loading="lazy"></div><figcaption><b>06</b>The sign</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- THE TABLE, camera pans across a laid table -->
+<section class="table" id="table" aria-labelledby="table-title">
+  <div class="table__pin">
+    <div class="table__head">
+      <p class="eyebrow">On the table</p>
+      <h2 id="table-title" class="split">Pull up a chair.</h2>
+    </div>
+    <div class="table__frame">
+      <div class="table__inner">
+        <img src="images/table.jpg" width="1080" height="782" alt="A wooden table crowded with glasses of juice, an iced drink and a milkshake, a Caesar salad, a watermelon salad, nachos and a bowl of soup" loading="lazy">
+        <i class="dot" style="--x:50%;--y:16%"><b>1</b></i>
+        <i class="dot" style="--x:93%;--y:27%"><b>2</b></i>
+        <i class="dot" style="--x:74%;--y:43%"><b>3</b></i>
+        <i class="dot" style="--x:37%;--y:57%"><b>4</b></i>
+        <i class="dot" style="--x:33%;--y:88%"><b>5</b></i>
+        <i class="dot" style="--x:18%;--y:60%"><b>6</b></i>
+      </div>
+    </div>
+    <div class="table__cap" aria-live="polite"><p class="table__n"><b id="tabN">1</b> / 6</p><h3 id="tabT">Cold brews</h3><p id="tabP">From ₹199</p></div>
+    <ol class="table__list">
+      <li><b>Cold brews</b> <span>from ₹199</span></li>
+      <li><b>Milkshakes</b> <span>from ₹269</span></li>
+      <li><b>Overloaded Nachos</b> <span>₹345</span></li>
+      <li><b>Caesar Salad</b> <span>from ₹275</span></li>
+      <li><b>Salads</b> <span>from ₹245</span></li>
+      <li><b>Health Club juices</b> <span>₹199</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PIZZA, slice by slice -->
+<section class="slice" id="pizza" aria-labelledby="slice-title">
+  <div class="slice__pin">
+    <div class="slice__copy">
+      <p class="eyebrow">From the oven</p>
+      <h2 id="slice-title" class="split">Slice by slice.</h2>
+      <p>Six pizzas, ₹495 to ₹645: All Green, 3 Cheese, Funghi Trifolati, Lamb Pepperoni, Ranch Chicken and Peri-peri Chicken.</p>
+      <p class="slice__n" aria-hidden="true">Slice <b id="sliceN">8</b> / 8</p>
+    </div>
+    <div class="slice__img"><img src="images/pizza.jpg" width="1080" height="766" alt="A hand lifting a slice of pizza from a wooden board, long strings of melted cheese stretching down" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- CARDS -->
+<section class="sips" aria-labelledby="sips-title">
+  <div class="wrap">
+    <h2 id="sips-title" class="split">Sip. Share. Sweeten.</h2>
+    <div class="sips__grid">
+      <article class="card card--a"><div class="card__img"><img src="images/brunch.jpg" width="1000" height="760" alt="A table laid with a tall milky drink, salads, a green soup and a cocktail glass of orange juice, beside a FondOf napkin" loading="lazy"></div><h3>Plates for the table</h3><p>Soups, salads and entrées to put in the middle: nachos, poppers, fries, satay.</p></article>
+      <article class="card card--b"><div class="card__img"><img src="images/sweets.jpg" width="1000" height="636" alt="Brownie, doughnuts, a muffin and cake slices on plates" loading="lazy"></div><h3>Something sweet</h3><p>Brownies, cheesecakes, tiramisu and nine flavours of gelato topped with nuts.</p></article>
+      <article class="card card--c"><div class="card__img"><img src="images/spread.jpg" width="725" height="453" alt="Juices, a milkshake and a mocktail with salads and nachos on a wooden table" loading="lazy"></div><h3>Coolers</h3><p>Mocktails, milkshakes, iced teas and a Health Club of fresh juices.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu" aria-labelledby="menu-title">
+  <div class="wrap">
+    <h2 id="menu-title" class="split">The menu</h2>
+    <p class="menu__lead">Transcribed from the printed FondOf menu on the café’s EazyDiner listing. Prices in rupees, and they may have changed since.</p>
+    <div class="tabs" role="tablist" aria-label="Menu sections"></div>
+    <div class="panels">
+<section class="mp" data-name="Coffee"><h3>Classic coffees</h3><ul><li><span>Cappuccino</span><i></i><b>₹178</b></li><li class="grp"><span>Café latté</span></li><li class="sub"><span>Vanilla</span><i></i><b>₹185</b></li><li class="sub"><span>Peach</span><i></i><b>₹195</b></li><li class="sub"><span>Hazelnut</span><i></i><b>₹205</b></li><li class="sub"><span>Lotus</span><i></i><b>₹215</b></li><li><span>Mocha</span><i></i><b>₹189</b></li><li><span>Americano</span><i></i><b>₹159</b></li><li><span>Espresso</span><i></i><b>₹129</b></li></ul><h3>Cold brews</h3><ul><li><span>Classic Cold Brew</span><i></i><b>₹199</b></li><li><span>Honey Cinnamon Cold Brew</span><i></i><b>₹209</b></li><li><span>Vanilla Cold Brew</span><i></i><b>₹209</b></li></ul><h3>Cold coffees</h3><ul><li><span>Vanilla Cold Coffee</span><i></i><b>₹229</b></li><li><span>Cranberry Cold Coffee</span><i></i><b>₹249</b></li><li><span>Peach Cold Coffee</span><i></i><b>₹249</b></li></ul><h3>Hot chocolate</h3><ul><li><span>Classic Hot Chocolate</span><i></i><b>₹249</b></li><li><span>Peanut Butter Hot Chocolate</span><i></i><b>₹269</b></li><li><span>Nutella Hot Chocolate</span><i></i><b>₹289</b></li></ul><h3>Coffee blends</h3><ul><li><span>Cookie Blend</span><i></i><b>₹289</b></li><li><span>Nutella Blend</span><i></i><b>₹299</b></li></ul></section>
+<section class="mp" data-name="Coolers"><h3>Iced teas</h3><ul><li><span>Peach Iced Tea</span><i></i><b>₹199</b></li><li><span>Lemon Iced Tea</span><i></i><b>₹199</b></li></ul><h3>Signature mocktails</h3><ul><li><span>Kobbari Colada</span><i></i><b>₹249</b></li><li><span>Melon Cooler</span><i></i><b>₹259</b></li><li><span>Spicy Mango</span><i></i><b>₹229</b></li></ul><h3>Milkshakes</h3><ul><li><span>Nutty Milkshake</span><i></i><b>₹299</b></li><li><span>Popcorn Milkshake</span><i></i><b>₹289</b></li><li><span>Oreo Milkshake</span><i></i><b>₹299</b></li><li><span>Kiwi Milkshake</span><i></i><b>₹269</b></li></ul><h3>Health club</h3><ul><li><span>A B C</span><i></i><b>₹199</b></li><li><span>Swedish Detox</span><i></i><b>₹199</b></li><li><span>Melon Splash</span><i></i><b>₹199</b></li></ul></section>
+<section class="mp" data-name="Starters"><h3>Soups</h3><ul><li><span>Crema di Funghi<small>Veg / non-veg, with a slice of garlic bread</small></span><i></i><b>₹249 / 299</b></li><li><span>Cream of Broccoli<small>Veg / non-veg, with a slice of garlic bread</small></span><i></i><b>₹249 / 299</b></li><li><span>Italian Minestrone<small>Veg / non-veg, with a slice of garlic bread</small></span><i></i><b>₹249 / 299</b></li></ul><h3>Salads</h3><ul><li><span>Healthy Fresh Salad<small>Lettuce, tomatoes, onions, carrot, cucumber, bell pepper, olives</small></span><i></i><b>₹245</b></li><li><span>Crunchy Sprouts Salad<small>Assorted sprouts, roasted pepper, vinaigrette</small></span><i></i><b>₹245</b></li><li><span>American Waldorf Salad<small>Walnuts, apple, grapes, lettuce, mayo</small></span><i></i><b>₹299</b></li><li><span>Ginger Melon Salad<small>Honey, melon, ginger, lettuce, lime</small></span><i></i><b>₹245</b></li><li><span>Caesar Salad<small>Classic / chicken / prawn</small></span><i></i><b>₹275 / 350 / 390</b></li><li><span>Acai Muesli Bowl<small>Seeds, nuts, fruits and berries with muesli</small></span><i></i><b>₹399</b></li></ul><h3>Entrées</h3><ul><li><span>Overloaded Nachos<small>Veg / non-veg, with crème cheddar and salsa</small></span><i></i><b>₹345</b></li><li><span>Jalapeño Cheese Poppers</span><i></i><b>₹345</b></li><li><span>French Fries<small>Classic / peri-peri / cheese</small></span><i></i><b>₹240 / 250 / 270</b></li><li><span>Crocchette di Pollo<small>Chicken nuggets</small></span><i></i><b>₹395</b></li><li><span>Cheese Garlic Bread</span><i></i><b>₹249</b></li><li><span>Honey Chilli Lotus Stem</span><i></i><b>₹345</b></li><li><span>Cajun Dusted Fish Goujons</span><i></i><b>₹425</b></li><li><span>Fried Fish with Tartar Sauce</span><i></i><b>₹425</b></li><li><span>Chicken Satay</span><i></i><b>₹395</b></li></ul></section>
+<section class="mp" data-name="Pizza &amp; burgers"><h3>Pizzas</h3><ul><li><span>All Green Pizza<small>Veggies, tomato sauce, mozzarella, basil</small></span><i></i><b>₹495</b></li><li><span>3 Cheese Pizza<small>Cheddar, mozzarella, cottage cheese, olives, veggies, basil</small></span><i></i><b>₹495</b></li><li><span>Funghi Trifolati<small>Tomato sauce, button mushrooms, oregano, veggies, mozzarella</small></span><i></i><b>₹495</b></li><li><span>Lamb Pepperoni Pizza<small>Lamb pepperoni with mozzarella</small></span><i></i><b>₹645</b></li><li><span>Ranch Chicken Pizza<small>Chicken, feta, mozzarella, onions, raisins, ranch</small></span><i></i><b>₹595</b></li><li><span>Peri-peri Chicken Pizza<small>Chicken fillet, green onion, capsicum, onions, goat cheese, peri-peri sauce</small></span><i></i><b>₹595</b></li></ul><h3>Burgers</h3><ul><li><span>Mexican Bean Burger<small>Beans, oats and nachos, topped with melted cheddar</small></span><i></i><b>₹345</b></li><li><span>Grilled Veg Burger<small>Grilled vegetables with feta and fresh basil</small></span><i></i><b>₹345</b></li><li><span>Crunchy Chicken Burger<small>Crispy chicken, gherkins, iceberg, cheddar, onion rings</small></span><i></i><b>₹395</b></li><li><span>Chicken Tikka Burger<small>Chicken tikka on a soft bun with laccha onion</small></span><i></i><b>₹395</b></li></ul></section>
+<section class="mp" data-name="Sandwiches &amp; mains"><h3>Sandwiches</h3><ul><li><span>BBQ Cottage Cheese<small>Plain / grilled</small></span><i></i><b>₹345 / 385</b></li><li><span>Veg Club<small>Tomato, cucumber, lettuce, cheese, coleslaw</small></span><i></i><b>₹385</b></li><li><span>French Croissant<small>Veg / chicken</small></span><i></i><b>₹325 / 385</b></li><li><span>Chicken Tikka<small>Chicken tikka, lettuce, onion lachha</small></span><i></i><b>₹385</b></li><li><span>Classic Chicken Club<small>Chicken, tomato, lettuce, cheese, red onion, mayo</small></span><i></i><b>₹425</b></li></ul><h3>Staples</h3><ul><li><span>Pasta, your way<small>Choose a pasta (penne, farfalle, spaghetti), a protein (veggies, chicken, prawns) and a sauce (alfredo, arrabiata, aglio olio, pesto)</small></span><i></i><b>₹475 / 550 / 550</b></li></ul><h3>Main course</h3><ul><li><span>Grilled Fish<small>With a velouté sauce</small></span><i></i><b>₹495</b></li><li><span>Baked Vegetables<small>Tender, caramelised seasoned veggies</small></span><i></i><b>₹345</b></li><li><span>Grilled Chicken<small>Cajun seasoning, veggies, mashed potato, brown sauce</small></span><i></i><b>₹495</b></li><li><span>Mushroom Stroganoff<small>With herbed rice</small></span><i></i><b>₹395</b></li><li><span>Chicken Stroganoff<small>With herb-flavoured rice</small></span><i></i><b>₹495</b></li></ul></section>
+<section class="mp" data-name="Sweet"><h3>Desserts</h3><ul><li><span>Brownie with ice cream</span><i></i><b>₹295</b></li><li><span>Walnut Brownie with ice cream</span><i></i><b>₹329</b></li><li><span>Lotus Biscoff Cheesecake</span><i></i><b>₹329</b></li><li><span>Nutella Cheesecake</span><i></i><b>₹295</b></li><li><span>Assorted Pastry</span><i></i><b>₹225</b></li><li><span>Tiramisu</span><i></i><b>₹295</b></li></ul><h3>Gelato, topped with nuts</h3><ul><li><span>Roasted Almond &amp; Figs</span><i></i><b>₹245</b></li><li><span>Honeymoon Delight</span><i></i><b>₹245</b></li><li><span>Alphonso Delight</span><i></i><b>₹245</b></li><li><span>Fresh Strawberry</span><i></i><b>₹245</b></li><li><span>Fresh Lychee</span><i></i><b>₹245</b></li><li><span>Fresh Custard Apple</span><i></i><b>₹245</b></li><li><span>Jamaican Chocolate Fudge</span><i></i><b>₹245</b></li></ul></section>
+
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="visit" id="visit" aria-labelledby="visit-title">
+  <div class="wrap">
+    <h2 id="visit-title" class="split">Come by.</h2>
+    <div class="visit__grid">
+      <div class="dial" id="dial">
+        <svg viewBox="-22 -22 244 244" role="img" aria-label="A 24-hour dial with the open hours, 7:30 AM to 10:30 PM, highlighted">
+          <circle class="dial__track" cx="100" cy="100" r="80"/>
+          <circle class="dial__arc" id="dialArc" cx="100" cy="100" r="80" transform="rotate(22.5 100 100)"/>
+          <g class="dial__ticks"></g>
+          <g class="dial__lbl"><text x="100" y="-8">12 AM</text><text x="100" y="208">12 PM</text><text x="207" y="100">6 AM</text><text x="-7" y="100">6 PM</text></g>
+          <g id="hand" class="dial__hand"><circle cx="100" cy="20" r="8"/></g>
+        </svg>
+        <div class="dial__txt"><p class="dial__state" id="state">Open daily</p><p class="dial__hrs">7:30 AM to 10:30 PM</p></div>
+      </div>
+      <div class="visit__col">
+        <p class="label">Find us</p>
+        <p class="big">2-40/67, Sy. No. 23 to 28, Road 1, Jubilee Garden, Kothaguda, Kondapur, Hyderabad</p>
         <div class="actions">
-          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Fond+Of+The+Coffee+Place+Jubilee+Garden+Kothaguda+Hyderabad" target="_blank" rel="noopener">Get directions</a>
-          <a class="link" href="#coffee">See what we pour</a>
+          <a class="btn btn--amber" href="https://www.google.com/maps/search/?api=1&amp;query=Fond+Of+Coffee+Lounge+Jubilee+Garden+Kothaguda+Kondapur+Hyderabad" target="_blank" rel="noopener">Open in Maps</a>
+          <a class="btn" href="https://www.eazydiner.com/hyderabad/fondof-coffee-lounge-kothaguda-hyderabad-695353" target="_blank" rel="noopener">EazyDiner listing</a>
         </div>
-        <dl class="hero__meta">
-          <div><dt>For two</dt><dd>₹200 to ₹1,000</dd></div>
-          <div><dt>Rated</dt><dd>4.7 from 1.2K reviews</dd></div>
-          <div><dt>Seating</dt><dd>Indoors and out</dd></div>
+        <dl class="facts">
+          <div><dt>Hours</dt><dd>7:30 AM to 10:30 PM daily. The printed menu lists 11 AM to 10 PM.</dd></div>
+          <div><dt>For two</dt><dd>About ₹1,200</dd></div>
+          <div><dt>Rated</dt><dd>4.7 from 854 ratings on EazyDiner</dd></div>
+          <div><dt>Good to know</dt><dd>Outdoor seating, air-conditioned, takeaway, kids welcome, wheelchair accessible. Veg and non-veg.</dd></div>
         </dl>
       </div>
-      <figure class="mat">
-        <div class="frame" data-slot="hero" data-alt="The room itself: the plants, the cane chairs and wooden tables in daylight">
-          <img src="images/window-1920.jpg" srcset="images/window-960.jpg 960w, images/window-1920.jpg 1920w" sizes="(min-width: 60rem) 540px, 100vw" width="1920" height="2360" alt="Potted plants on the sill of an open café window" fetchpriority="high" style="object-position: 50% 55%">
-        </div>
-        <figcaption><span>A window seat, in the plants</span><span>Jubilee Garden</span></figcaption>
-      </figure>
     </div>
-  </section>
-
-  <section class="room paper" id="room" aria-labelledby="room-title">
-    <div class="container">
-      <figure class="photo">
-        <div class="frame" data-slot="room" data-alt="Inside FondOf: wooden furniture, woven cane chairs and potted greenery">
-          <img src="images/room-1920.jpg" srcset="images/room-960.jpg 960w, images/room-1920.jpg 1920w" sizes="(min-width: 60rem) 58vw, 100vw" width="1920" height="1280" alt="A light dining room with wooden tables and woven rattan chairs" loading="lazy">
-        </div>
-      </figure>
-      <div class="room__text">
-        <h2 id="room-title">Wood, cane and a lot of green</h2>
-        <dl class="ruled">
-          <div><dt>Seating</dt><dd>Indoor and outdoor, among potted plants</dd></div>
-          <div><dt>Furniture</dt><dd>Wooden tables, woven cane chairs</dd></div>
-          <div><dt>Wi-Fi</dt><dd>Free, for a morning of work</dd></div>
-          <div><dt>Parking</dt><dd>Plenty</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <section class="coffee" id="coffee" aria-labelledby="coffee-title">
-    <div class="container">
-      <div class="coffee__head">
-        <h2 id="coffee-title">Pick a cup</h2>
-        <p>Five of the specialty brews on the bar. Choose a strip.</p>
-      </div>
-      <div class="rail-strips" role="group" aria-label="Coffee and drinks">
-        <button type="button" class="strip" data-name="Espresso" data-kind="The classic, pulled short" data-note="The base of everything on the bar." aria-pressed="true" aria-controls="label"><span>Espresso</span></button>
-        <button type="button" class="strip strip--hazelnut" data-name="Hazelnut cappuccino" data-kind="Espresso, steamed milk, hazelnut" data-note="One of the house favourites." aria-pressed="false" aria-controls="label"><span>Hazelnut cappuccino</span></button>
-        <button type="button" class="strip strip--pourover" data-name="Pour-over" data-kind="Brewed by hand, a cup at a time" data-note="For a slow afternoon at the window." aria-pressed="false" aria-controls="label"><span>Pour-over</span></button>
-        <button type="button" class="strip strip--matcha" data-name="Matcha espresso" data-kind="Matcha with a shot of espresso" data-note="Green tea and coffee in one glass." aria-pressed="false" aria-controls="label"><span>Matcha espresso</span></button>
-        <button type="button" class="strip strip--chocolate" data-name="Hot chocolate" data-kind="No coffee in this one" data-note="For whoever came along for the company." aria-pressed="false" aria-controls="label"><span>Hot chocolate</span></button>
-      </div>
-      <div class="label" id="label" aria-live="polite" style="--stain: var(--brew-espresso)">
-        <span class="swatch" aria-hidden="true"></span>
-        <h3 id="label-name">Espresso</h3>
-        <p id="label-kind">The classic, pulled short</p>
-        <span class="k" id="label-note">The base of everything on the bar.</span>
-        <ul class="label__all">
-          <li>Hazelnut cappuccino</li><li>Pour-over</li><li>Matcha espresso</li><li>Hot chocolate</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="kitchen paper" id="kitchen" aria-labelledby="kitchen-title">
-    <div class="container">
-      <div class="kitchen__text">
-        <h2 id="kitchen-title">The kitchen runs all day</h2>
-        <ul class="dishes">
-          <li><h3>Breakfast platters</h3><span>Any hour</span></li>
-          <li><h3>French toast</h3><span>Sweet</span></li>
-          <li><h3>Pastas</h3><span>Plates</span></li>
-          <li><h3>Risottos</h3><span>Plates</span></li>
-          <li><h3>Burrata pizza</h3><span>To share</span></li>
-        </ul>
-        <p class="note">Plenty of vegetarian and vegan dishes on the menu.</p>
-      </div>
-      <figure class="photo">
-        <div class="frame" data-slot="kitchen" data-alt="The burrata pizza, or a breakfast platter, on a wooden table">
-          <img src="images/pizza-1920.jpg" srcset="images/pizza-960.jpg 960w, images/pizza-1920.jpg 1920w" sizes="(min-width: 60rem) 58vw, 100vw" width="1920" height="1280" alt="A pizza slid into a wood-fired oven on a long peel" loading="lazy" style="object-position: 55% 50%">
-        </div>
-      </figure>
-    </div>
-  </section>
-
-  <section class="desserts paper" aria-labelledby="desserts-title">
-    <div class="container">
-      <h2 id="desserts-title">Save room for these two</h2>
-      <article class="card">
-        <h3>Filter coffee tiramisu</h3>
-        <p class="ed">South Indian filter coffee, Italian dessert</p>
-      </article>
-      <article class="card">
-        <h3>Pistachio cheesecake</h3>
-        <p class="ed">A house favourite</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="visit paper" id="visit" aria-labelledby="visit-title">
-    <div class="container">
-      <div class="visit__head">
-        <h2 id="visit-title">Find us in Jubilee Garden</h2>
-        <div class="actions">
-          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Fond+Of+The+Coffee+Place+Jubilee+Garden+Kothaguda+Hyderabad" target="_blank" rel="noopener">Open in Google Maps</a>
-        </div>
-      </div>
-      <dl class="ruled">
-        <div><dt>Address</dt><dd>2-40/67, Sy. No. 23 to 28, Road 1, Jubilee Garden, Kothaguda, Kondapur, Hyderabad</dd></div>
-        <div><dt>Open</dt><dd><span class="fill" data-fill="hours">hours to be added</span></dd></div>
-        <div><dt>Phone</dt><dd><span class="fill" data-fill="phone">number to be added</span></dd></div>
-        <div><dt>For two</dt><dd>₹200 to ₹1,000</dd></div>
-        <div><dt>Good for</dt><dd>Laptop mornings, meetings, quiet coffee dates</dd></div>
-      </dl>
-    </div>
-  </section>
+  </div>
+</section>
 
 </main>
 
-<div class="dock">
-  <a class="btn" href="#coffee">What we pour</a>
-  <a class="btn btn--solid" href="https://www.google.com/maps/search/?api=1&amp;query=Fond+Of+The+Coffee+Place+Jubilee+Garden+Kothaguda+Hyderabad" target="_blank" rel="noopener">Directions</a>
-</div>
-
-<footer class="colophon paper">
-  <div class="container">
-    <a class="mark" href="#top" aria-label="FondOf, back to top">FondOf</a>
-    <div>
-      <p>FondOf, the coffee place. 2-40/67, Road 1, Jubilee Garden, Kothaguda, Kondapur, Hyderabad. Specialty coffee and an all-day kitchen, indoors and out among the plants. Free Wi-Fi and parking.</p>
-      <p data-credits>Photographs: <a href="https://commons.wikimedia.org/wiki/File:Window_in_a_cafe_in_San_Gimignano_(02182)2.jpg">Rhododendrites</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Restaurant_room_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg">Basile Morin</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Pizza_baker_woman_stone_oven_2.jpg">Øyvind Holmstad</a> (CC BY-SA 4.0), via Wikimedia Commons.</p>
-    </div>
+<footer class="foot">
+  <div class="wrap">
+    <svg class="foot__bean bean-ic" role="presentation"><use href="#bean"/></svg>
+    <p class="foot__word" aria-hidden="true"><i>f</i><i>o</i><i>n</i><i>d</i><i>o</i><i>f</i></p>
+    <ul class="foot__links"><li><a href="#menu">Menu</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=Fond+Of+Coffee+Lounge+Jubilee+Garden+Kothaguda+Kondapur+Hyderabad" target="_blank" rel="noopener">Maps</a></li><li><a href="https://www.eazydiner.com/hyderabad/fondof-coffee-lounge-kothaguda-hyderabad-695353" target="_blank" rel="noopener">EazyDiner</a></li></ul>
+    <p class="foot__credit">FondOf Coffee Lounge, Jubilee Garden, Kondapur, Hyderabad. Photographs and menu are from the café’s public EazyDiner listing, shown here as a design preview.</p>
   </div>
 </footer>
 
-<script>
-document.documentElement.classList.add('js');
-
-// Mobile menu: close on link click, outside tap and Escape.
-(() => {
-  const d = document.querySelector('.menu'); if (!d) return;
-  d.addEventListener('click', (e) => { if (e.target.closest('a')) d.open = false; });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); } });
-  document.addEventListener('click', (e) => { if (d.open && !d.contains(e.target)) d.open = false; });
-})();
-
-// Strips: choosing one drops it and fills the label.
-(() => {
-  const strips = [...document.querySelectorAll('.strip')];
-  const label = document.getElementById('label');
-  const set = (s) => {
-    strips.forEach((x) => x.setAttribute('aria-pressed', x === s));
-    label.style.setProperty('--stain', getComputedStyle(s).getPropertyValue('--stain'));
-    document.getElementById('label-name').textContent = s.dataset.name;
-    document.getElementById('label-kind').textContent = s.dataset.kind;
-    document.getElementById('label-note').textContent = s.dataset.note;
-  };
-  strips.forEach((s) => s.addEventListener('click', () => set(s)));
-})();
-
-// The air: a slow, warm field drifting behind the hero and the coffee strips.
-(() => {
-  const canvas = document.getElementById('air');
-  const gl = canvas.getContext('webgl', { antialias: false, premultipliedAlpha: false });
-  if (!gl) return;
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const vs = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
-  const fs = `precision mediump float;uniform vec2 r;uniform float t;uniform vec2 m;
-  float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
-  float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
-  float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<5;i++){v+=a*n(p);p*=2.02;a*=.5;}return v;}
-  void main(){vec2 uv=gl_FragCoord.xy/r.y;vec2 q=uv*1.6;q.y-=t*.018;
-    vec2 w=vec2(fbm(q+vec2(0.,t*.01)),fbm(q+vec2(5.2,1.3)));
-    float d=distance(gl_FragCoord.xy/r,m);q+=(w-.5)*1.4+vec2(0.,.25)*smoothstep(.35,0.,d);
-    float v=fbm(q+w*1.8);
-    vec3 paper=vec3(.935,.918,.888),cream=vec3(.985,.957,.89),amber=vec3(.96,.86,.68),sage=vec3(.85,.89,.80);
-    vec3 c=mix(paper,cream,smoothstep(.35,.75,v));c=mix(c,amber,smoothstep(.62,.9,v)*.55);c=mix(c,sage,smoothstep(.55,.2,v)*.5);
-    gl_FragColor=vec4(c,1.);}`;
-  const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
-  const pr = gl.createProgram();
-  gl.attachShader(pr, sh(gl.VERTEX_SHADER, vs)); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(pr);
-  if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return;
-  gl.useProgram(pr);
-  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
-  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
-  const loc = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
-  const uR = gl.getUniformLocation(pr, 'r'), uT = gl.getUniformLocation(pr, 't'), uM = gl.getUniformLocation(pr, 'm');
-  let mx = -1, my = -1, tx = -1, ty = -1;
-  const size = () => { canvas.width = Math.max(1, innerWidth / 2 | 0); canvas.height = Math.max(1, innerHeight / 2 | 0); gl.viewport(0, 0, canvas.width, canvas.height); gl.uniform2f(uR, canvas.width, canvas.height); };
-  size(); addEventListener('resize', size);
-  addEventListener('pointermove', (e) => { tx = e.clientX / innerWidth; ty = 1 - e.clientY / innerHeight; }, { passive: true });
-  let visible = true, raf = 0; const t0 = performance.now();
-  const frame = (now) => {
-    mx += (tx - mx) * 0.04; my += (ty - my) * 0.04;
-    gl.uniform1f(uT, (now - t0) / 1000); gl.uniform2f(uM, mx, my);
-    gl.drawArrays(gl.TRIANGLES, 0, 3);
-    if (!still && visible) raf = requestAnimationFrame(frame);
-  };
-  frame(t0 + 20000);
-  canvas.classList.add('is-on');
-  if (still) return;
-  const zones = document.querySelectorAll('.hero, .coffee');
-  const seen = new Set();
-  const io = new IntersectionObserver((es) => {
-    es.forEach((e) => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target));
-    const was = visible; visible = seen.size > 0;
-    if (visible && !was) { cancelAnimationFrame(raf); raf = requestAnimationFrame(frame); }
-  });
-  zones.forEach((z) => io.observe(z));
-  document.addEventListener('visibilitychange', () => { if (document.hidden) { visible = false; } else if (seen.size) { visible = true; raf = requestAnimationFrame(frame); } });
-})();
-</script>
-<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
-document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
